@@ -7,21 +7,19 @@ Props:
 * width: number
 * height: number
 * viewBox: string [optional]
-* children: node (See: #layout)
+* children: [Layout](https://github.com/Hellenic/react-hexgrid/wiki/API-reference#layout)
 
 # Layout
 
 Component to be passed on to the HexGrid as a child. Controls the layout and orientation of the hexagons.
 
 Props:
-* children: PropTypes.node.isRequired
-* className: PropTypes.string
-* className: PropTypes.string
-* className: PropTypes.string
-    flat: PropTypes.bool,
-    origin: PropTypes.object,
-    size: PropTypes.object,
-    spacing: PropTypes.number
+* className: string [optional]
+* flat: bool [optional]
+* origin: object [optional]
+* size: object [optional]
+* spacing: number [optional]
+* children: Array of [Hexagons](https://github.com/Hellenic/react-hexgrid/wiki/API-reference#hexagon)
 
 # Hexagon
 
