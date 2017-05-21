@@ -19,9 +19,11 @@ Props:
 * origin: object [optional]
 * size: object [optional]
 * spacing: number [optional]
-* children: Array of [Hexagons](https://github.com/Hellenic/react-hexgrid/wiki/API-reference#hexagon)
+* children: node (See below)
 
 # Hexagon
+
+Component to render one single hexagon. Should be placed inside Layout component for the context.
 
 ## Text
 
